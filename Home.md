@@ -6,7 +6,7 @@ https://github.com/shelandy/multi-refactory/tree/processsing-mode
 ** starting from Processing and Ardunio
 * maintain compatibility with other software tool, such as Processing-mode under emacs or the built-in IDE of processing or Arduino
 
-# sample project entry for ~/.multi-refrc projects setting file
+# sample project entry for ~/.multi-refrac projects setting file
 
 > [/home/minime/MYPATHTO/MYPROJECT_DIR]
 >   // multi-refrc template file
