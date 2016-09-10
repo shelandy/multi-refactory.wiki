@@ -8,8 +8,9 @@ https://github.com/shelandy/multi-refactory/tree/processsing-mode
 
 # sample project entry for ~/.multi-refrac projects setting file
 
-> [/home/minime/MYPATHTO/MYPROJECT_DIR]
->   // multi-refrc template file
+` [/home/minime/MYPATHTO/MYPROJECT_DIR]
+   // multi-refrc template file
+`
 >   -javafilesonly	// pure Java project
 >   //  input files and directories (processed recursively)
 >   /home/minime/MYPATHTO/MYPROJECT_DIR
