@@ -19,6 +19,8 @@ https://github.com/shelandy/multi-refactory/tree/processsing-mode
    //  directory where tag files are stored
    -refs /home/minime/Xrefs/MYPATHTO/MYPROJECT_DIR
    //  number of tag files
+`
+`
    -refnum=10
    -set cp /home/minime/MYPATHTO/MYPROJECT_DIR
    -set qcp "${dq}${cp}${dq}" 	// quoted classpath (if it contains spaces)
